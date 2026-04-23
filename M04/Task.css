@@ -1,0 +1,12 @@
+ul{
+    text-align: start;
+    font-size: large;
+    display: flex;
+    gap: 25px;
+}
+
+h2{
+    text-align: center;
+    font-style: oblique;
+}
+
